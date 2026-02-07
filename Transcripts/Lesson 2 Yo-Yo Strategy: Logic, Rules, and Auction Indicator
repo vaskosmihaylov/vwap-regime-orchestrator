@@ -1,0 +1,357 @@
+Hello! In this lesson, we will talk 
+a little about the Uyo strategy. 
+Uyo straat is my original strategy, 
+which uses the initial movement of the 
+market to get an idea of which of the 
+two bands' first deviation is 
+most likely to react. 
+The challenge I faced at
+ 
+the beginning, when I realized that such a 
+strategy had the potential to work, was 
+to prove in a truly empirical way 
+what the day would actually be like at the beginning, 
+relying only on the first few 
+candles and their movement to 
+understand which of the two bands would react.
+ 
+How did I come up with this strategy?
+When I was observing the market and VAP levels
+in general, I noticed that quite often
+at the beginning of the day, the price reacted from
+one VOAP or within the limits of one
+ 
+Vlap,
+after previously moving in the other direction.
+And little by little, I realized and
+clarified in my mind what the strategy could be
+and what rules it should have.
+ 
+Then I tested it and saw that it had a
+fairly high success rate.
+In order to help myself and
+everyone else who wants to trade
+this successful strategy, I created
+ 
+an indicator, and this is one of the indicators
+you have access to, and this is the
+indicator
+you can put on your chart, and it actually
+looks like this
+. This indicator works for NQ and
+ 
+ES. ES has a slightly higher success rate,
+ but both have success rates
+above 70%.
+If you want to see accurate statistics,
+you can go to Optimal Trading
+Statistics. There you will see a monthly
+breakdown of when and how it works.
+ 
+The best thing about this indicator is that 
+you can scroll back and see exactly what happened on each day,
+ so you can check for yourself whether 
+you understand the strategy and see how
+successful or unsuccessful it actually is.
+And it is successful. And 
+it is successful.
+What does this indicator do and
+what are the principles
+of this strategy? When we open 
+the market, depending on what happens 
+in the first few minutes after 
+the market opens, we need to 
+get an idea of the indicator, and we as 
+people need to get an idea of whether 
+we have activation of this strategy. What 
+does activation mean? Activation means 
+prerequisites. Activation means 
+the opportunity to trade logically, 
+to trade this strategy from our 
+bands. What do we see? For example, this is 
+January 8 this year. 
+What do we see at the beginning?
+ 
+We see a 
+chaotic but balanced movement at the 
+beginning of the market around the VLAP levels. 
+Then we fall down quite aggressively. 
+Now, when there is this indication for 
+me, that is, that the bears, the sellers 
+have power in the market, I expect that when
+ 
+the price returns to the first deviation
+above, that is, to the aa line where
+the price is already expensive, these same people will
+become active and start buying,
+pushing the price down. That's how
+simple
+the logic of this strategy is. At the moment, 
+when it is activated, a label appears
+with the name 
+blitz short written on it. What is the win rate based on 
+the whole of last year? In this case, 83%.
+ 
+What does blitz short mean for us? Short is 
+the direction in which we will trade in the future.
+ That is, if we reach the upper 
+band, that is our short. If it were 
+long, we would have to look for the lower band for 
+towards the center. That is the idea behind this 
+label and this information.
+ 
+What does blitz mean? We have three types of 
+entry. Blitz, say combo. Blitz means 
+the price after opening. The opening is here 
+there is a thin gray line. You can 
+see where we opened. It must have passed 
+specifically to have passed 
+2.5 points or 10 ticks in the 
+direction opposite to the direction in which 
+we will trade in the future. That is, 
+if we open here and see that the price 
+drops 10 ticks, then we have an indication 
+that when it returns to the upper 
+band, it will give us the opportunity to 
+trade down again. Why these 10 
+ticks down? Because these 
+10 ticks tell us that there is seller strength, 
+which we want to see in the first 
+minutes. This is the first entry. Blitz. 
+The second is safe. Save is when we don't 
+necessarily have a 10-tick movement, but we have 
+15 bars, i.e. 15 separate candlesticks, 
+which have closed below or above Vlap. In 
+this case, if we want to trade, we 
+need this thing to have closed 15 here 
+candles in this zone below the V-top. 
+This is another type of evidence. It is no longer 
+related to the space that will 
+be covered.
+ 
+That is, with the price, with the change in 
+price, but with the time we will 
+actually spend below the V-pattern, which also 
+in itself suggests weakness, 
+shows the strength of sellers and the weakness of 
+buyers, against whom we will trade 
+at a later stage. The last strategy is 
+a combination of the two. If the 
+so-called combo is activated, it shows us that 
+yes, we have moved 10 ticks, but in addition 
+to that, we have held out for more than 15 bars,
+ 
+actually 15 candlesticks have remained in
+this zone, which gives us a chance and an even
+greater statistical chance of having a
+successful trade. These percentages
+are automatically displayed below. And what 
+happens when we reach 
+In this case, we have a short trade. At the moment, in 
+which we reach the upper band, we get 
+a label that says shortpits.
+Now our stop loss is always 
+calculated based on the distance from 
+VLAP to the band at the moment of entering the 
+trade. What does this mean? If 
+the distance from VLAP to the band is more than 
+20 ticks, our stop loss must be 
+40 ticks. 
+If the distance is 
+less than 20 ticks, our stop loss is 20 
+ticks. Why? This distance between VLUP and
+ 
+BН somehow measures how much 
+the market moves during the day, so that we 
+can be sensitive to these movements, 
+because there are days when a movement of 
+20 ticks is nothing, and there are days when 
+a movement of 20 ticks is significant. So that 
+we can be sensitive to this
+ 
+specificity of the day, we set a
+so-called dynamic stop loss, so that
+we can
+really cover ourselves in the event that
+the price, as it is here, slightly
+exceeds the level of the first band, that
+it will ultimately return to the VAP.
+ 
+Our take profit. We have two 
+take profits. One is Vlap, and the other 
+is fixed. Fixed take profit is actually 
+20 ticks, i.e. a distance less than 
+the distance between VAP, and Vlup is our 
+second take profit. Sometimes, when we have 
+a larger VLAP, our take profit will be
+ 
+significantly larger.
+Sometimes, and sometimes it is 
+smaller, as is the case today. This strategy 
+has been tested with real trades and comes out 
+very well. And there are days when 
+our stop loss has to be a little 
+bigger, so in this case we have 
+a rather negative take profit to stop
+ 
+loss, but this is only on some days and
+because it is dynamic and take profit,
+especially take profit 2 Vap
+dynamic and due to the high success rate
+this strategy is
+extremely successful.
+This is January 8. Let's go back 
+to 
+January 7 in this case. Here we have 
+a long one. I was in that 
+trade at the time. Here we were literally at two 
+ticks. The stop loss should have been taken, but it wasn't.
+ 
+And the trade was successful again. Here 
+it was only 20 ticks stop loss because 
+the distance between Vlup and the band was 
+less than 20 ticks. It perfectly covered 
+our stop loss. There was no profit. So, in 
+this case, we have a positive take 
+profit. Why? Because 20 ticks and actually 
+and Vap does not mean one to one, rather 
+it was that day. What happens during the 
+day? We see buyer activity. 
+Combo in this case. We had enough 
+distance, and we had enough 
+candles. We have activated. 
+We are going to fall. At the moment of 
+touch, which is here. We are entering. 
+Maybe with a limit. That's how I like to 
+do it. Directly at the level so that I can 
+cover the maximum stop zone, then 
+down. That is definitely the recommended 
+entry. And then the price 
+returns and another victory. 
+Let's go back to the previous day.
+ 
+Here we have a label, but we never 
+reach the lower band so that we can 
+trade our UO strategy.
+In this case, on this day we have a very nice 
+bounce, but these are the other 
+classic strategies. Yes, in this video 
+we will only talk about yo-yo. Let's go back 
+one more day. Another such day 
+very strongly aggressive. The price never 
+reaches the lower band. This is 
+Monday, if you notice. There is 
+a label at the bottom that shows that 
+the win rate for all Mondays was 
+the lowest, which is 68% in real terms. That is, 68% 
+of the trades taken on Monday using 
+this yo-yo strategy were successful.
+So it's a good idea to look for a yo-yo 
+strategy on this day of the NQ, which has 
+a much higher success rate on 
+Mondays, and is smaller.
+ 
+Let's continue.
+Here
+the day starts here and falls. We have a combo.
+We have spent enough time and
+covered enough distance. In 
+the case of this particular strategy, the 
+success rate is 67%. We get to 
+here. Our stop loss is dynamic. Here it is 
+above. The indicator shows it to you immediately
+,
+ and in the end, another victory. Another
+defeated day. This is January 2.
+Let's go back to Nazareth. These are not
+selected days. I'm going back from the current 
+date to the past by 
+days, and we're looking at it in real time. By 
+downloading the indicator, you can all 
+see how many days it has been 
+successful, how many days it has been unsuccessful, and 
+make sure that the strategy is successful.
+ 
+If you find any flaws, I will be grateful, because that will only allow me to
+develop it further.
+In this case, it was another super aggressive day.
+It doesn't give us the opportunity to enter, despite the label, because it doesn't reach the upper band.
+ Again, a very nice 
+vilabounce. Here it is.
+ 
+Here is an example of an unsuccessful day. We have fallen 
+down. This is December 30. We have fallen 
+down. We have started. Very little 
+distance between the band and between the vilabounce 
+and between the band. A small stop loss. In 
+the end, the yo-yo happens, but we 
+get hit with the stop loss and we have to be 
+honest. Things didn't happen that day,
+ even though they did happen, but we 
+are at a loss.
+Here we have a very big movement. Just to 
+measure how far it is between Penda 
+and between A, 37 ticks. That's not a little 
+at all. The market opens here. We're making 
+an upward movement. It shows us again 
+Monday. It shows us that the blitz 
+strategy has been activated. There is an 86%
+success rate in this development 
+at the beginning of the day's strategy, but 
+below it tells us to keep Monday in mind 
+again and that there is a reduced chance of success. 
+However, we reach the band. Very 
+clean reaction and we immediately cover and take 
+profit one. A little later we cover and 
+Take Profit 2, which is actually our 
+V-line, 
+which has fallen a little and is here without 
+hitting the stop loss 
+even once.
+ 
+No, not once and without 
+hitting it. If it hits once, everything 
+is over. So without hitting our 
+stop loss, let's turn it around, our 
+days are over. 
+That's it. We press, we go back.
+ 
+Here's another day that, unfortunately, is a
+loss, and again by a little. We go up,
+we go back, we activate here. That's
+our goal. We break through it a little again and
+success.
+We don't have these strategies here.
+We don't have them here again. A very aggressive day. 
+We don't reach the lower band at all. This 
+indicator helps you. Here it is, December 22 
+.
+Again, on Monday 
+we start. It is clear that we are stronger 
+than weak. Balanced, but because 
+we are above Vlapa and due to the initial 
+movement, we have activated the slow 
+strategy. Why slow? Because we haven't 
+made the necessary ticks after 
+the upward opening. 
+What happens next? 
+We started to hold out 
+long enough. And on Monday, 68% 
+and the moment we reach the lower 
+band, look at what a clean reaction and 
+absolute victory. Look 
+how clean. You can examine this 
+strategy in detail. Once you set the 
+indicator, you can observe it. I 
+like to keep this indicator 
+on all the time so that I can see it, not get 
+distracted, not forget, because there are many 
+lines, there are many strategies, and I want to 
+remember to trade this successful one, 
+at least for last year and now for
+ 
+the beginning of this year.
+I recommend that everyone set up the indicator and start looking at it because it gives very good results.
+This is for the yo strategy.
+I hope you like it.
+I hope you like it.

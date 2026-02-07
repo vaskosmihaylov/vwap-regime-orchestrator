@@ -1,0 +1,313 @@
+Lesson 4 indicators.
+So,
+we write trading view.
+We open
+the Trading View page.
+We click here.
+We select, for example,
+full chart.
+We will close the tools
+on the side here so that they do not interfere with us at the moment.
+And this is
+our chart. The first thing we will 
+do is change this here at the top 
+so that each one is one minute. What 
+does NL mean?
+Each of these red or green 
+things is called a
+ 
+Each candlestick represents
+a specific period of time and tells
+the story of what happened to the price during
+that time. In this case, since
+we have set it to one minute, each
+candlestick is one minute.
+ 
+What story does it tell us?
+Here is a green candlestick.
+What does this candlestick say?
+We have the body of the candlestick and the wick. These tiny
+protruding things at the top. Here and here.
+What does Ken tell us? That the price opened here 
+here. That is, at the beginning of this one 
+minute. The price was here. 
+It went this way. It went here, but in the 
+end it closed here, and 
+that's why it's green, because it opened 
+lower than it closed.
+ 
+And accordingly, a red candlestick. This 
+green one, for example, opened here, went 
+here, went here, and ultimately 
+closed here. Then it opened, 
+started the second minute.
+It opened here, went 
+to here, slid to here, but ultimately 
+closed here. For us, this is 
+extremely important. For us, the candlesticks 
+tell us the story of what the intentions 
+of the price and the people who actually control it 
+are.
+With candlesticks alone, of course, we cannot 
+trade. In order to be able to 
+trade, we need to add our first 
+indicator. Before we do that, I would just like to 
+ask your permission to change 
+and turn on Dark Team so that 
+everything is dark, because that's how I'm 
+used to trading and that's how it feels 
+normal to me, it doesn't stress me out.
+ 
+Now, the first indicator we will add,
+ and perhaps the most important one for us, is called
+Vlap or Volume weighted average price.
+This is a technical indicator that shows us
+the volume-weighted average
+price. What does volume-weighted 
+average price mean? The average price means 
+the averaged price. If something is sold 
+for approximately 1000 BGN and is sold by 
+another party for 900 BGN, its average 
+price is 950 BGN. When the price is also volume-weighted, it not only shows 
+the average price between the highest and 
+the lowest, but also takes into account how many 
+people bought or sold the item at a given level.
+So, if the average price is 1000, 900, and 950, the volume-weighted average price takes into account the volume of 
+the item sold at a given level.
+ 
+So, if 
+for example the average price is 1000 and 
+900 and 950, the average price, taking into account the volume, also takes into account how many 
+people actually bought at 1000 and 
+how many actually bought at 900.
+This indicator is extremely important to us, because evidence shows that large institutional traders use it a lot. 
+This indicator is extremely important to 
+us because evidence shows that 
+large institutional 
+traders 
+use it a lot. 
+Most trading is no longer 
+done by people, but by algorithms and 
+computers.
+ 
+For them, it is extremely important to know what the
+average or fair price is,
+especially if volume is also included in it.
+So we will use this indicator a lot,
+ and it is the basis of
+my strategy.
+Where do we include the indicator? Here it is 
+indicator above. We click, we write Vap.
+ 
+Here is the volume weighted average price.
+We open
+this window. Here's what appeared.
+Green, yellow, green. We click on here
+here on the side, you can click. Here it is, 
+which you just added. It is season vi
+up. We will use this one for now. Press 
+settings. These are the settings. The band
+must be there. Here we are at three.
+Click on style. We will make it 
+yellow.
+We will make it a little bigger so that it is 
+visible. This too.
+This is also 
+okay. What do we see at the moment?
+The market has opened here. See how it 
+changes. Here it is darker blue. Here 
+it turns black. The market has opened here. It says 
+1.30. Not 1.30. It's 4:30 Bulgarian 
+time. I haven't set the 
+time zone yet.
+And candlesticks start appearing 
+up, down, up, down, up, and 
+down.
+ 
+I will explain to you specifically what my 
+strategy is.
+using Vлаap, but right now I just want 
+you to see what it looks like. What do 
+these bands mean?
+The green band below means a low price 
+according to this indicator.
+ 
+The yellow one means the fair average
+price at the moment, and the upper green
+band or the upper green line is a high
+price.
+When
+the candlesticks touch the lower one, it
+means that the price is rather low.
+ 
+When the candlesticks touch the upper band, 
+it indicates that the price is rather 
+high. In other words, the logic is that buyers will be found here,
+ and sellers will be found here.
+ And that is of great interest to us.
+ As for the yellow band, it is simply 
+fair.
+ 
+To this chart 
+we will add another VLAP.
+ 
+This time it will be the so-called
+Vlap,
+which is included here on the left
+in the field.
+Here is the VLP. Take it and put it on 
+the first one from the market opening.
+ 
+Here are three more lines.
+Green, green, and blue. They are smaller, and
+that's how we'll tell them apart.
+ 
+Both vl, the one that is season and the one 
+that is from the first candle, are important to 
+us because the price usually corresponds and 
+reacts to them.
+The next indicator we will 
+use is the so-called initial 
+balance.
+ 
+What is initial balance?
+Initial balance is the lowest and
+highest
+value as a movement price.
+on the market for the first hour from
+opening at
+4:30 Bulgarian time to 530.
+ 
+The initial balance is extremely important to us,
+because statistics show that if
+the price moves,
+we create an initial balance with the highest
+point, say here and somewhere here. After
+a little while, I will show you a visual example. and the price 
+breaks, i.e., crosses one of these two 
+lines, i.e., the lowest point or the 
+lowest line or the highest 
+line. Then the chance of it returning and 
+breaking the lower, opposite, other 
+line is less than 15%.
+That is, looking at the initial balance, we can 
+judge what the market will be like 
+by the end of the day.
+ 
+We take one hour from the market opening, 
+4:30-5:30 Bulgarian time, the top 
+line, the bottom line, and from there we can 
+get an idea of what the 
+price will do by the end of the day.
+ 
+How do we activate this indicator? We click
+again here on the indicator,
+type initial balance
+and select this
+upper one.
+It appears here somewhere. We 
+click on it twice or from here
+from the indicators.
+Here it is.
+Now here we must change it to 8,
+by
+and
+that's how it should be. That's right. That's right. This
+way, it always catches the first hour.
+We remove the extra levels. We remove this. 
+Ah, we remove the delta
+and here below we reduce
+am
+we reduce
+the background to be
+smaller.
+That's it. So that we can
+see the candlesticks.
+We want okay. This is our ial ban.
+ 
+Here's 
+what appeared. A red line 
+at the bottom and a green line at the top.
+The red line is because of this one, because of 
+this week of the one that touched 
+this at 4.32, 
+and the green line is because of this one.
+And this is our initial balance.
+ 
+Why am I using initial balance? I will 
+make a video explaining each 
+indicator specifically what it means, 
+how we use it, different types of 
+strategies depending on how the market moves.
+ Everything will be explained in great detail
+, but now that we are talking about
+ 
+indicators, it is important for us, I repeat,
+ because if 
+the price breaks above our upper niche balance, 
+as is the case, the chance of breaking the 
+lower one is 15%, less than 15%, purely 
+statistically, historically, going 
+back years. So you can see for yourselves 
+that this can give us an idea of what 
+the price is going to do.
+Once we have a chart set up with 
+all three of these indicators, 
+we are ready to 
+understand how the 
+strategy actually works.
+ 
+At a later stage, we will add two more 
+indicators, which are for when 
+we want to use more advanced 
+strategies, 
+but for now, this is absolutely 
+enough. Here on the left, remove 
+volume. These are the levels at the bottom, 
+which rise upwards. But we 
+don't need them. We will use volume, 
+but in a different way, with 
+another indicator. So you can remove this.
+ And so your chart is left with the three 
+indicators. A season vi app with its 
+bands above and below. An viel app with this
+with this blue one, actually with the other smaller 
+green ones and the in al balance indicator, 
+which shows the first hour, the highest and 
+the lowest, the highest and the lowest 
+level.
+ 
+And this is the chart as it is. We have to do the same
+thing for AM and for 
+NQ,
+because we will be looking at both charts.
+We will look at 
+ES and NQ simultaneously and look for
+synchronization between them. This is also 
+important. 
+So you just have to 
+repeat the same process for nq.
+ 
+Exactly the same thing. And it can help you
+if you want, for example, you can press the VW app here
+and you can just click on it. Just let me see
+where it is. Here it is.
+ This way, you 
+copy it along with its settings
+,
+ and you don't need to enter them 
+again, but anyway, I don't think it's 
+that big of a deal.
+ 
+Do the same for NQ.
+And
+that's it for this video.
+Subscribe, write to me in the comments.
+I will be happy to answer if you have
+any questions that have arisen so far. In 
+the next video, we'll start talking about 
+the actual strategies, how to 
+use the indicators, how to enter 
+and exit trades, and generally 
+understand what the price is doing. But
+that's it for now. y
